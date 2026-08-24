@@ -1,5 +1,6 @@
 set -x
 ENGINE=${1:-vllm}
+if [ "$#" -gt 0 ]; then shift; fi
 
 num_cpus_per_env_worker=0.1
 
